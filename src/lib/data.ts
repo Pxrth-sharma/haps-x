@@ -13,7 +13,7 @@ export const startups: Startup[] = [
   },
   {
     id: '2',
-    name: 'HealthWave',
+    name: 'SpaceVerse',
     founder: 'Bob Williams',
     industry: 'Health Technology',
     description: 'A wearable device that monitors vital signs and predicts health risks in real-time.',
@@ -138,11 +138,11 @@ export const news: NewsArticle[] = [
   },
   {
     id: '4',
-    title: 'HealthWave Wearable Gets FDA Clearance',
+    title: 'SpaceVerse Wearable Gets FDA Clearance',
     source: 'The Verge',
     date: 'July 20, 2024',
-    excerpt: 'HealthWave\'s vital sign monitoring wearable has received FDA clearance, paving the way for a US market launch later this year.',
-    content: 'The FDA clearance marks a major milestone for HealthWave. Their wearable device provides continuous monitoring of key health metrics like heart rate variability, blood oxygen levels, and body temperature. Its proprietary algorithm can detect early signs of potential health issues, alerting users and their doctors. The company is targeting a direct-to-consumer launch in the fourth quarter.',
+    excerpt: 'SpaceVerse\'s vital sign monitoring wearable has received FDA clearance, paving the way for a US market launch later this year.',
+    content: 'The FDA clearance marks a major milestone for SpaceVerse. Their wearable device provides continuous monitoring of key health metrics like heart rate variability, blood oxygen levels, and body temperature. Its proprietary algorithm can detect early signs of potential health issues, alerting users and their doctors. The company is targeting a direct-to-consumer launch in the fourth quarter.',
     image: 'startup-2',
     url: '#',
   },
