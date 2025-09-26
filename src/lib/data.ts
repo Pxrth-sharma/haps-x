@@ -31,6 +31,16 @@ export const startups: Startup[] = [
     achievements: 'Prototype achieved 0-60 in 2.5s.',
     image: 'startup-rush',
   },
+  {
+    id: 'hungerhub',
+    name: 'HungerHub',
+    founder: 'Alex Chen',
+    industry: 'Food Tech',
+    description: 'A revolutionary food delivery service focusing on hyper-local, artisanal eateries.',
+    pitchDeckUrl: '#',
+    achievements: 'Partnered with over 50 local restaurants.',
+    image: 'startup-hungerhub',
+  },
 ];
 
 export const mentors: Mentor[] = [
