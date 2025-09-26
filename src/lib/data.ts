@@ -4,7 +4,7 @@ export const startups: Startup[] = [
   {
     id: '1',
     name: 'FinTech Innovators',
-    founder: 'Alice Johnson',
+    founder: 'Ayushi Singh',
     industry: 'Financial Technology',
     description: 'Revolutionizing personal finance with AI-driven budget planning and investment advice.',
     pitchDeckUrl: '#',
