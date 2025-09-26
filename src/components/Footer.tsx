@@ -43,7 +43,7 @@ export default function Footer() {
               <Link href="/terms" target="_blank" rel="noopener noreferrer">Terms</Link>
             </Button>
             <Button variant="link" size="sm" asChild>
-              <Link href="#">Privacy</Link>
+              <Link href="/privacy" target="_blank" rel="noopener noreferrer">Privacy</Link>
             </Button>
           </div>
         </div>
