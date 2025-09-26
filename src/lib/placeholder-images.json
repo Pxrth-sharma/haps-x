@@ -13,10 +13,10 @@
       "imageHint": "finance technology"
     },
     {
-      "id": "startup-2",
-      "description": "An aircraft in flight",
-      "imageUrl": "https://images.unsplash.com/photo-1432889490240-84c5655d282a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdnJhdGlvbnxlbnwwfHx8fDE3NTk0MjU0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "aircraft aviation"
+      "id": "startup-gourmetgo",
+      "description": "A delicious gourmet meal",
+      "imageUrl": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb29kfGVufDB8fHx8MTc1OTQzNDM0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet food"
     },
     {
       "id": "startup-3",
