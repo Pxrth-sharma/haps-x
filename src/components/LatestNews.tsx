@@ -18,7 +18,7 @@ export default function LatestNews() {
             Stay updated with the latest happenings in the startup world.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {news.map((article) => {
             const image = PlaceHolderImages.find(
               (img) => img.id === article.image
