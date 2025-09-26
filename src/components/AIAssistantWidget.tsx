@@ -13,6 +13,8 @@ import {
 import { Input } from '@/components/ui/input';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Bot, Loader2, Send, Sparkles, X } from 'lucide-react';
+import { getAIChatResponse } from '@/ai/flows/ai-chat';
+import { useToast } from '@/hooks/use-toast';
 
 type Message = {
   role: 'user' | 'assistant';
@@ -24,6 +26,7 @@ export default function AIAssistantWidget() {
   const [isLoading, setIsLoading] = useState(false);
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
+  const { toast } = useToast();
 
   const handleToggle = () => setIsOpen(!isOpen);
 
@@ -36,15 +39,23 @@ export default function AIAssistantWidget() {
     setInput('');
     setIsLoading(true);
 
-    // Simulate AI response
-    setTimeout(() => {
+    try {
+      const result = await getAIChatResponse({ prompt: input });
       const aiResponse: Message = {
         role: 'assistant',
-        content: `This is a placeholder response for: "${input}". The AI logic is not yet implemented.`,
+        content: result.response,
       };
       setMessages((prev) => [...prev, aiResponse]);
+    } catch (error) {
+      console.error(error);
+      toast({
+        variant: 'destructive',
+        title: 'Error',
+        description: 'Failed to get a response from the AI. Please try again.',
+      });
+    } finally {
       setIsLoading(false);
-    }, 1500);
+    }
   };
 
   return (
