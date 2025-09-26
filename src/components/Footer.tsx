@@ -17,7 +17,7 @@ export default function Footer() {
           </p>
           <div className="flex justify-center mt-6 space-x-4">
             <Button variant="ghost" size="icon" asChild>
-              <Link href="https://twitter.com/AyushiS32158984" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <Link href="https://x.com/home" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                 <Twitter className="h-5 w-5" />
               </Link>
             </Button>
