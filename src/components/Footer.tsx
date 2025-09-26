@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Rocket, Twitter, Linkedin, Github } from 'lucide-react';
+import { Rocket } from 'lucide-react';
 import { Button } from './ui/button';
 
 export default function Footer() {
@@ -15,23 +15,6 @@ export default function Footer() {
             Connecting the next generation of innovators with the resources they
             need to succeed.
           </p>
-          <div className="flex justify-center mt-6 space-x-4">
-            <Button variant="ghost" size="icon" asChild>
-              <Link href="https://x.com/home" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-                <Twitter className="h-5 w-5" />
-              </Link>
-            </Button>
-            <Button variant="ghost" size="icon" asChild>
-              <Link href="#" aria-label="LinkedIn">
-                <Linkedin className="h-5 w-5" />
-              </Link>
-            </Button>
-            <Button variant="ghost" size="icon" asChild>
-              <Link href="#" aria-label="GitHub">
-                <Github className="h-5 w-5" />
-              </Link>
-            </Button>
-          </div>
         </div>
         <hr className="my-8 border-border/40" />
         <div className="flex flex-col items-center sm:flex-row sm:justify-between">
