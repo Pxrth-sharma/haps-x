@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { CheckCircle } from 'lucide-react';
-import FeaturedStartups from '@/components/FeaturedStartups';
 
 export default function AboutPage() {
   const aboutHeroImage = PlaceHolderImages.find((img) => img.id === 'about-hero');
@@ -65,7 +64,6 @@ export default function AboutPage() {
         </div>
       </section>
       
-      <FeaturedStartups />
     </div>
   );
 }

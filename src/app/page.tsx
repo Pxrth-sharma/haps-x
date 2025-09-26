@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import OpeningAnimation from '@/components/OpeningAnimation';
 import Hero from '@/components/Hero';
-import FeaturedStartups from '@/components/FeaturedStartups';
 import LatestNews from '@/components/LatestNews';
 
 export default function Home() {
@@ -24,7 +23,6 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center">
       <Hero />
-      <FeaturedStartups />
       <LatestNews />
     </div>
   );
