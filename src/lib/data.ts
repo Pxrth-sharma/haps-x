@@ -31,6 +31,16 @@ export const startups: Startup[] = [
     achievements: 'Pilot programs launched in 10 schools.',
     image: 'startup-4',
   },
+  {
+    id: 'rush',
+    name: 'Rush',
+    founder: 'Chris Nolan',
+    industry: 'Automotive',
+    description: 'Electric cars with a focus on speed and performance.',
+    pitchDeckUrl: '#',
+    achievements: 'Prototype achieved 0-60 in 2.5s.',
+    image: 'startup-rush',
+  },
 ];
 
 export const mentors: Mentor[] = [
