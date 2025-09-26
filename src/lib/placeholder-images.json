@@ -13,12 +13,6 @@
       "imageHint": "finance technology"
     },
     {
-      "id": "startup-gourmetgo",
-      "description": "A delicious gourmet meal",
-      "imageUrl": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb29kfGVufDB8fHx8MTc1OTQzNDM0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gourmet food"
-    },
-    {
       "id": "startup-4",
       "description": "EdTech platform on a laptop",
       "imageUrl": "https://images.unsplash.com/photo-1584697964190-7383cbee8277?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlZHVjYXRpb24lMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc1ODg1MDkzNXww&ixlib=rb-4.1.0&q=80&w=1080",

@@ -12,16 +12,6 @@ export const startups: Startup[] = [
     image: 'startup-1',
   },
   {
-    id: 'gourmetgo',
-    name: 'GourmetGo',
-    founder: 'Bob Williams',
-    industry: 'Food Delivery',
-    description: 'AI-powered meal recommendations and delivery from top local chefs.',
-    pitchDeckUrl: '#',
-    achievements: 'Launched in 3 major cities.',
-    image: 'startup-gourmetgo',
-  },
-  {
     id: '4',
     name: 'EduVerse',
     founder: 'David Green',
