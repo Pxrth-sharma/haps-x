@@ -40,7 +40,7 @@ export default function Footer() {
           </p>
           <div className="flex mt-4 -mx-2 sm:mt-0">
             <Button variant="link" size="sm" asChild>
-              <Link href="#">Terms</Link>
+              <Link href="/terms" target="_blank" rel="noopener noreferrer">Terms</Link>
             </Button>
             <Button variant="link" size="sm" asChild>
               <Link href="#">Privacy</Link>
