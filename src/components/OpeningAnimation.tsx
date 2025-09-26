@@ -15,6 +15,9 @@ export default function OpeningAnimation() {
             Haps-X
           </h1>
         </div>
+        <p className="mt-4 text-lg md:text-xl text-foreground/80">
+          Your Startup, Our Sphere of Opportunities
+        </p>
       </div>
     </div>
   );
