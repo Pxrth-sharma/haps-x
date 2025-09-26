@@ -55,9 +55,9 @@ export default function LatestNews() {
                 </CardContent>
                 <div className="p-6 pt-0">
                    <Button variant="link" asChild className="p-0 text-accent">
-                    <a href={article.url} target="_blank" rel="noopener noreferrer">
+                    <Link href={`/news/${article.id}`} target="_blank" rel="noopener noreferrer">
                       Read More <ArrowRight className="ml-2 h-4 w-4" />
-                    </a>
+                    </Link>
                   </Button>
                 </div>
               </Card>

@@ -31,6 +31,7 @@ export type NewsArticle = {
   source: string;
   date: string;
   excerpt: string;
+  content: string;
   image: string;
   url: string;
 };
