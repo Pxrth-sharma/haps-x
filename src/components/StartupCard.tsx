@@ -23,31 +23,31 @@ export default function StartupCard({ startup }: StartupCardProps) {
 
   return (
     <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 hover:-translate-y-1">
-      {image && (
-        <div className="relative h-48 w-full">
-          <Image
-            src={image.imageUrl}
-            alt={startup.name}
-            fill
-            className="object-cover"
-            data-ai-hint={image.imageHint}
-          />
-        </div>
-      )}
-      <CardHeader>
-        <CardTitle className="font-headline text-xl">{startup.name}</CardTitle>
-        <Badge variant="secondary" className="w-fit">{startup.industry}</Badge>
-      </CardHeader>
-      <CardContent className="flex-grow">
-        <CardDescription>{startup.description}</CardDescription>
-      </CardContent>
-      <CardFooter>
-        <Button variant="link" asChild className="p-0 text-accent">
-          <Link href={startup.pitchDeckUrl}>
-            View Pitch Deck <ArrowRight className="ml-2 h-4 w-4" />
-          </Link>
-        </Button>
-      </CardFooter>
+      <Link href={`/startups/${startup.id}`} target="_blank" rel="noopener noreferrer" className="flex flex-col h-full">
+        {image && (
+          <div className="relative h-48 w-full">
+            <Image
+              src={image.imageUrl}
+              alt={startup.name}
+              fill
+              className="object-cover"
+              data-ai-hint={image.imageHint}
+            />
+          </div>
+        )}
+        <CardHeader>
+          <CardTitle className="font-headline text-xl">{startup.name}</CardTitle>
+          <Badge variant="secondary" className="w-fit">{startup.industry}</Badge>
+        </CardHeader>
+        <CardContent className="flex-grow">
+          <CardDescription>{startup.description}</CardDescription>
+        </CardContent>
+        <CardFooter>
+          <div className="text-accent text-sm font-semibold flex items-center">
+              View Details <ArrowRight className="ml-2 h-4 w-4" />
+          </div>
+        </CardFooter>
+      </Link>
     </Card>
   );
 }
