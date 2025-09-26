@@ -22,16 +22,6 @@ export const startups: Startup[] = [
     image: 'startup-gourmetgo',
   },
   {
-    id: '3',
-    name: 'GreenShift',
-    founder: 'Carol White',
-    industry: 'Sustainable Energy',
-    description: 'Developing innovative solutions for affordable and efficient solar energy storage.',
-    pitchDeckUrl: '#',
-    achievements: 'Partnered with three major utility companies.',
-    image: 'startup-3',
-  },
-  {
     id: '4',
     name: 'EduVerse',
     founder: 'David Green',
