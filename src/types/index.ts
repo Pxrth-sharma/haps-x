@@ -24,3 +24,13 @@ export type Investor = {
   bio: string;
   image: string;
 };
+
+export type NewsArticle = {
+  id: string;
+  title: string;
+  source: string;
+  date: string;
+  excerpt: string;
+  image: string;
+  url: string;
+};

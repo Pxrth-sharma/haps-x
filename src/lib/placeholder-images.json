@@ -83,6 +83,24 @@
       "description": "Innovative team working together",
       "imageUrl": "https://images.unsplash.com/photo-1492366254240-43affaefc3e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NTg5MDg0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "team collaboration"
+    },
+    {
+      "id": "news-1",
+      "description": "Abstract image representing financial growth",
+      "imageUrl": "https://images.unsplash.com/photo-1624953901718-f6045b41295c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaW5hbmNlJTIwZ3Jvd3RofGVufDB8fHx8MTc1OTMwMjI4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial growth"
+    },
+    {
+      "id": "news-2",
+      "description": "A close-up of a solar panel",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzb2xhciUyMHBhbmVsfGVufDB8fHx8MTc1OTMwMjMyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "solar panel"
+    },
+    {
+      "id": "news-3",
+      "description": "Students using VR headsets in a classroom",
+      "imageUrl": "https://images.unsplash.com/photo-1593312942137-339a4497e6e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ciUyMGNsYXNzcm9vbXxlbnwwfHx8fDE3NTkzMDIzNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vr classroom"
     }
   ]
 }

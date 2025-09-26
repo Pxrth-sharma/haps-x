@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import OpeningAnimation from '@/components/OpeningAnimation';
 import Hero from '@/components/Hero';
 import FeaturedStartups from '@/components/FeaturedStartups';
+import LatestNews from '@/components/LatestNews';
 
 export default function Home() {
   const [showAnimation, setShowAnimation] = useState(true);
@@ -24,6 +25,7 @@ export default function Home() {
     <div className="flex flex-col items-center">
       <Hero />
       <FeaturedStartups />
+      <LatestNews />
     </div>
   );
 }

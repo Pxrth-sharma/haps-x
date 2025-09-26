@@ -1,4 +1,4 @@
-import type { Startup, Mentor, Investor } from '@/types';
+import type { Startup, Mentor, Investor, NewsArticle } from '@/types';
 
 export const startups: Startup[] = [
   {
@@ -102,5 +102,35 @@ export const investors: Investor[] = [
     interests: ['AI/ML', 'HealthTech', 'EdTech'],
     bio: 'Seed stage investors backing ambitious founders in rapidly growing technology sectors.',
     image: 'investor-4',
+  },
+];
+
+export const news: NewsArticle[] = [
+  {
+    id: '1',
+    title: 'FinTech Innovators Raises $5M in Series A Funding',
+    source: 'TechCrunch',
+    date: 'July 26, 2024',
+    excerpt: 'The AI-powered personal finance platform, FinTech Innovators, announced a successful $5 million Series A round led by Growth Ventures.',
+    image: 'news-1',
+    url: '#',
+  },
+  {
+    id: '2',
+    title: 'How GreenShift is Revolutionizing Solar Storage',
+    source: 'Wired',
+    date: 'July 24, 2024',
+    excerpt: 'An in-depth look at GreenShift\'s groundbreaking battery technology and its potential to reshape the sustainable energy landscape.',
+    image: 'news-2',
+    url: '#',
+  },
+  {
+    id: '3',
+    title: 'EduVerse Partners with 50 More Schools for VR Learning',
+    source: 'EdSurge',
+    date: 'July 22, 2024',
+    excerpt: 'The EdTech startup is rapidly expanding its reach, bringing immersive virtual reality classrooms to thousands of new students this fall.',
+    image: 'news-3',
+    url: '#',
   },
 ];
