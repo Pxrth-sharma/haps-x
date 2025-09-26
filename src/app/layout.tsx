@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import AIAssistantWidget from '@/components/AIAssistantWidget';
 
 export const metadata: Metadata = {
   title: 'Haps-X: The Entrepreneurial Hub',
@@ -39,6 +40,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
+        <AIAssistantWidget />
         <Toaster />
       </body>
     </html>
