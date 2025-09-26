@@ -1,1 +1,7 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/ai-startup-idea-generator.ts';
+import '@/ai/flows/ai-pitch-deck-guidance.ts';
+import '@/ai/flows/ai-mentor-matching.ts';
+import '@/ai/flows/ai-investor-recommendations.ts';
