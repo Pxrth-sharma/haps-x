@@ -25,7 +25,7 @@ const navItems = [
   { label: 'Startups', href: '/startups' },
   { label: 'Mentors', href: '/mentors' },
   { label: 'Investors', href: '/investors' },
-  { label: 'AI Assistant', href: '/dashboard' },
+  { label: 'Dashboard', href: '/dashboard' },
   { label: 'Contact', href: '/contact' },
 ];
 
